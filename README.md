@@ -1,4 +1,4 @@
-# 🔥 BeaconWatch – Beaconing & C2 Detection Tool (MVP)
+# BeaconWatch – Beaconing & C2 Detection Tool (MVP)
 
 **BeaconWatch** is a lightweight cybersecurity tool designed to detect  
 **periodic outgoing connections (beaconing)** commonly used by:
@@ -100,4 +100,5 @@ BeaconWatch/
 ├── beaconwatch.py           
 ├── reports/
 │   └── beaconwatch_log.csv  
+
 └── README.md
